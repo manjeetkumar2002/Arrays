@@ -68,7 +68,6 @@ int secondLargest(int arr[],int n){
     return secondMax;
 }
 // problem4 : Missing Number (1<=arr[i]<=N)
-
 int missingNo(int arr[],int n){
     int sum = (n * (n+1))/2;
 
@@ -79,7 +78,6 @@ int missingNo(int arr[],int n){
     }
     return sum - arrsum;
 }
-
 // problem5 : fibonacci series
 int nthFibonacciDigit(int n){
     if(n<2) return n;
@@ -92,7 +90,6 @@ int nthFibonacciDigit(int n){
     // nth digit present at n-1 th index
     return arr[n-1];
 }
-
 //problem6 Cyclic Rotate
 void rotate(int arr[],int n){
     if(n==0) return;
