@@ -1,5 +1,6 @@
 #include<iostream>
 #include<vector>
+#include<algorithm>
 using namespace std;
 // problem1 : Aggressive cows using linear search
 int aggressiveCows(vector<int> &arr, int k){
@@ -13,7 +14,7 @@ int aggressiveCows(vector<int> &arr, int k){
     // it is possible to place the cows
     // if not break from the loop other check next min distance because
     // we want to find the max distance value
-    for (int i = 1; i <= INT_MAX; i++)
+    for (int i = 1; i <= INT64_MAX; i++)
     {
         // firt cow is always place at first position
         int count = 1;
@@ -78,7 +79,7 @@ int aggressiveCows(vector<int> &arr, int k) {
  int kokoEat(vector<int>& arr, int k) {
         int ans = 1;
         
-        for(int i=1;i<=INT_MAX;i++){
+        for(int i=1;i<=INT64_MAX;i++){
             int time = 0;
             
             for(int j=0;j<arr.size();j++){
@@ -103,7 +104,7 @@ int aggressiveCows(vector<int> &arr, int k) {
         int start = 0;
         int end = 0;
 
-        for(int i=0;i<arr.size();i++){
+        for(int i=0;i<arr.size();i++){  
             start += arr[i];
             end = max(arr[i],end);
         }
